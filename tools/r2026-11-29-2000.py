@@ -115,8 +115,8 @@ def frame(t, T, G):
                 if k > 0.8:  # scan line
                     yy = 600 + ((k - 0.8) * 500) % 400
                     d.rectangle((W / 2 - 230, yy, W / 2 + 230, yy + 10), fill=(230, 50, 50))
-            if k > dur * 0.62:
-                bubble(img, "Token #23 mil gaya!", W / 2, 1300, pop((k - dur * 0.62) / 0.3), dark=True, fs=54)
+            if k > dur * 0.75:
+                bubble(img, "Token #23 mil gaya!", W / 2, 1300, pop((k - dur * 0.75) / 0.3), dark=True, fs=54)
         else:  # customer phone live counter dropping
             k = t - s5; dur = s6 - s5
             ctext(d, "Customer ke phone pe", W / 2 + 70, 250, F(58), INK)
