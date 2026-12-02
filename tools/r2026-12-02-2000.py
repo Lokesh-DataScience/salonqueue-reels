@@ -128,8 +128,8 @@ def frame(t, T, G):
             else:
                 kk = k - dur * 0.5
                 ctext(d, "Seedha kursi pe", W / 2 + 70, 250, F(70), INK)
-                chair(d, W / 2, 950, 1.6 * min(1, pop(kk / 0.3)))
-                if kk > 0.2: person(d, W / 2, 760, 1.9 * min(1, pop((kk - 0.2) / 0.3)), (230, 230, 235))
+                chair(d, W / 2, 950, 1.6 * max(0.05, min(1, pop(kk / 0.3))))
+                if kk > 0.2: person(d, W / 2, 760, 1.9 * max(0.05, min(1, pop((kk - 0.2) / 0.3))), (230, 230, 235))
                 badge(d, "0 min wait", W / 2, 1260, pop((kk - 0.3) / 0.3) if kk > 0.3 else 0, fill=INK, fg=Y, fs=60)
     else:  # CTA
         k = t - s6
